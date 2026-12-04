@@ -9,8 +9,11 @@ title: "From Embedded Linux to Kernel Contributor"
 
 **Sanjay Chitroda**  
 **Mentorship:** 1 March 2026 – 31 August 2026  
+**Status:** Graduated  
 **Primary subsystem:** Industrial I/O (IIO)  
 **Mentors:** Shuah Khan & Brigham Campbell
+
+> **Official listing:** this blog is hosted on the Linux Kernel Mentorship Program's mentee blogs page, where my mentor highlighted it: [LKMP Mentee Blogs](https://wiki.linuxfoundation.org/lkmp/lkmp_mentee_blogs).
 
 ### Before → Mentorship → After
 
@@ -49,7 +52,7 @@ title: "From Embedded Linux to Kernel Contributor"
 
 ## The journey
 
-I entered the LFX mentorship with more than eight years of Embedded Linux experience, including BSP development, Linux device drivers, multimedia systems, the Yocto Project and Linux kernel development in product environments.
+I entered the LFX mentorship with 8+ years of Embedded Linux experience, including BSP development, Linux device drivers, multimedia systems, the Yocto Project and Linux kernel development in product environments.
 
 I was already an upstream contributor through work in the Yocto Project. The specific transition I wanted to make through LFX was deeper and more sustained participation in the **upstream Linux kernel community**: working within a subsystem, submitting changes through the mailing-list workflow, responding to reviews, following linux-next and understanding how changes reach mainline.
 
@@ -132,12 +135,15 @@ This highlighted an important principle: **API ordering can be part of correctne
 |---|---|
 | Program | LFX Linux Kernel Mentorship — Spring 2026 |
 | Duration | 1 March 2026 – 31 August 2026 |
+| Status | Graduated |
 | Primary subsystem | Industrial I/O (IIO) |
 | Mainline | **20 accepted commits** |
 | linux-next | **27 additional commits** |
 | Total contributions | **47** |
 | Main focus | Driver modernization, resource management, error handling and lifecycle improvements |
 | Development model | Submission → review → revision → linux-next → mainline |
+
+These figures are the totals at the end of the mentorship, as recorded in the [final report](https://github.com/sanjay-embedded/LFX-Linux-kernel-Spring-2026/blob/master/submission/final-report.md). Commits in linux-next continue to move into mainline, so the live git logs under [Explore the work](#explore-the-work) are always the current source of truth.
 
 The numbers provide a useful measure of activity, but the larger outcome was learning how to develop changes with upstream review and long-term maintenance in mind.
 
@@ -202,7 +208,7 @@ I worked inside an upstream subsystem, followed its development tree, submitted 
 
 ### After mentorship
 
-I want to continue as an **independent Linux kernel contributor**, with IIO as an area where I can continue developing subsystem knowledge, reviewing patches and contributing improvements beyond the formal mentorship period.
+I graduated from the program and continue as an **independent Linux kernel contributor**, with IIO as an area where I keep developing subsystem knowledge, reviewing patches and contributing improvements beyond the formal mentorship period.
 
 The transition is therefore not simply:
 
@@ -248,15 +254,28 @@ The mentorship is a milestone, not an endpoint. I plan to continue contributing 
 
 The most important outcome is the change in how I approach kernel work: from primarily solving a product or code problem to thinking about the **quality, reviewability, maintainability and long-term integration of the upstream change**.
 
+## Thank you
+
+Thank you to my mentors, Shuah Khan and Brigham Campbell, for their weekly guidance and patient feedback; to the IIO maintainers and reviewers who took the time to review my patches; to my fellow mentees for the accountability; and to the Linux Foundation for running the program.
+
 ---
 
 ## Explore the work
 
-- [LFX Mentorship repository](https://github.com/sanjay-embedded/LFX-Linux-kernel-Spring-2026)
+**Program outcome**
+
+- [LKMP Mentee Blogs (official listing, this blog highlighted by my mentor)](https://wiki.linuxfoundation.org/lkmp/lkmp_mentee_blogs)
 - [Final report](https://github.com/sanjay-embedded/LFX-Linux-kernel-Spring-2026/blob/master/submission/final-report.md)
+
+**Upstream commits (live)**
+
+- [Linux kernel (mainline) contributions](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/log/?qt=author&q=sanjay+chitroda)
+- [linux-next contributions](https://git.kernel.org/pub/scm/linux/kernel/git/next/linux-next.git/log/?qt=author&q=sanjay+chitroda)
+- [Patch series](https://github.com/sanjay-embedded/LFX-Linux-kernel-Spring-2026/tree/master/patch-series)
+
+**Process and growth**
+
+- [LFX Mentorship repository](https://github.com/sanjay-embedded/LFX-Linux-kernel-Spring-2026)
 - [Mentorship milestones](https://github.com/sanjay-embedded/LFX-Linux-kernel-Spring-2026/blob/master/mentorship-milestones.md)
 - [Mentorship growth](https://github.com/sanjay-embedded/LFX-Linux-kernel-Spring-2026/blob/master/mentorship-growth.md)
 - [Upstream review process](https://github.com/sanjay-embedded/LFX-Linux-kernel-Spring-2026/blob/master/upstream-review-process.md)
-- [Patch series](https://github.com/sanjay-embedded/LFX-Linux-kernel-Spring-2026/tree/master/patch-series)
-- [Linux kernel contributions](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/log/?qt=author&q=sanjay+chitroda)
-- [linux-next contributions](https://git.kernel.org/pub/scm/linux/kernel/git/next/linux-next.git/log/?qt=author&q=sanjay+chitroda)
